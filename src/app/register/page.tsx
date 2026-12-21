@@ -8,7 +8,7 @@ import { registerschema } from '@/schema/register.schema';
 import { toast } from 'sonner';
 
 export default function Register() {
-  let form = useForm({
+ /* let form = useForm({
     defaultValues: {
       name: '',
       email: '',
@@ -22,12 +22,12 @@ export default function Register() {
 
   let {handleSubmit} = form
 
-  async function handleRegister(/* values */){
-    console.log(/* values */);
+  async function handleRegister( values ){
+    console.log( values );
     let response = await fetch("",{
       method:'POST',
       headers:{'Content-Type':'application/json'},
-      /* body:JSON.stringify(values) */
+       body:JSON.stringify(values) 
     })
     let result = await response.json()     
     console.log(result);
@@ -40,8 +40,8 @@ export default function Register() {
      toast.error(result.error.message,
      duration : 3000,
       position: "top-center")}
-     */
-  }
+     
+  }*/
 
   //call register api
   
@@ -50,7 +50,7 @@ export default function Register() {
     <>
       <div className='container mx-auto my-6 flex w-full flex-1 flex-col px-4 sm:my-12 sm:w-[80%] sm:p-2'>
       <h1 className='m-3 text-center text-3xl font-bold text-navy sm:m-4 sm:text-4xl'>Register</h1>
-        <form onSubmit={handleSubmit(handleRegister)}>
+        {/*<form onSubmit={handleSubmit(handleRegister)}>
           <div className='mx-auto grid w-full max-w-4xl grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-2'>
             <FieldGroup>
             <Controller
@@ -194,7 +194,7 @@ export default function Register() {
         <div className="mx-auto flex w-full max-w-4xl justify-center sm:justify-end">
           <Button className ="m-3 min-h-11 w-full rounded-full bg-navy px-6 py-4 text-lg text-white dark:bg-blue-950 dark:text-blue-300 sm:m-4 sm:w-auto" type='submit'>Register</Button>
         </div>
-        </form>
+        </form>*/}
       </div>
 
       {/* <div className='container w-[80%] mx-auto mt-12 p-2 m-5 flex-1 flex flex-col'>
