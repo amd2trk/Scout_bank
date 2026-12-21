@@ -3,10 +3,7 @@ import { Button } from '@/components/ui/button'
 import { Field, FieldGroup, FieldLabel } from '@/components/ui/field'
 import { Input } from '@/components/ui/input'
 import { Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from '@/components/ui/popover'
-import React, { useEffect, useRef, useState } from 'react'
-import ReactMarkdown from "react-markdown"
-import remarkGfm from "remark-gfm"
-import { number } from 'zod'
+
 
 export default function ArticleContent({ text, setText }: { text: string, setText: (t: string) => void }) {
   const [draft, setDraft] = useState(text)
