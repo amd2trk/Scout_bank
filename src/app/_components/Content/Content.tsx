@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button'
 import { Field, FieldGroup, FieldLabel } from '@/components/ui/field'
 import { Input } from '@/components/ui/input'
 import { Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from '@/components/ui/popover'
+import { useRef, useState } from 'react'
 
 
 export default function ArticleContent({ text, setText }: { text: string, setText: (t: string) => void }) {
