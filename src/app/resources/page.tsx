@@ -1,7 +1,5 @@
 "use client"
 import { Checkbox } from "@/components/ui/checkbox"
-import { Label } from "@/components/ui/label"
-import React from 'react'
 import { SearchIcon } from "lucide-react"
 import ContentCard from '../_components/ContentCard/ContentCard';
 import {
@@ -57,7 +55,7 @@ export default function Resources() {
                     />
                     <FieldContent>
                       <FieldLabel htmlFor="terms-checkbox-2">
-                        {sortlist.i}
+                        {sortlist}
                       </FieldLabel>
                     </FieldContent>
                   </Field>

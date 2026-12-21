@@ -37,8 +37,8 @@ export default function ArticleCreate() {
         <div className='w-full h-full p-2'>
           {tab === 'Review' && <Review text={text} setText={setText}></Review>}
           {tab === 'Content' && <Content text={text} setText={setText}></Content>}
-          {tab === 'Publish' && <Publish text={text} setText={setText}></Publish>}
-          {tab === 'Details' && <Details text={text} setText={setText}></Details>}
+          {tab === 'Publish' && <Publish></Publish>}
+          {tab === 'Details' && <Details></Details>}
         </div>
         </div>
       </>

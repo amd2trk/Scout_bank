@@ -2,7 +2,7 @@ import React from 'react'
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from "remark-gfm";
 
-export default function Review({ text, setText }: { text: string, setText: (t: string) => void }) {
+export default function Review({ text,  }: { text: string  }) {
   const checkpoints: { name: string; id: number }[] = [
     { name: "No summary", id: 1 },
     { name: "No summary", id: 2 },

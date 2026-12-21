@@ -7,15 +7,16 @@ import { tag } from '@/app/types/tag';
 import { Button } from '@/components/ui/button';
 
 export default function Details() {
-  let tags: tag[] = [
+  const tags: tag[] = [
     {
       name: "knots",
       id: 1
     }
   ]
+  //onSubmit={console.log("boom")}
   return (
     <>
-      <form className='grid grid-cols-1 lg:grid-cols-6 gap-4' onSubmit={console.log("boom")}>
+      <form className='grid grid-cols-1 lg:grid-cols-6 gap-4' >
         <div className='lg:col-span-1 grid gap-2 grid-cols-1 md:grid-cols-2 lg:grid-cols-1 items-start'>
           <div className='flex flex-col items-start justify-start gap-2 border  border-gray-300 rounded-2xl p-2'>
             <h2 className='text-navy text-2xl font-semibold ps-2 '>Target Stages</h2>
