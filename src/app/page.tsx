@@ -21,7 +21,8 @@ export default function Home() {
         <div className="flex flex-col searchBar ">
           <h1 className="text-navy font-bold text-3xl text-center p-2">Explore</h1>
           <div>
-            <Field className="max-w-sm">
+            <Field className="max-w-ﻻ
+             sm">
               <FieldLabel htmlFor="inline-start-input"></FieldLabel>
               <InputGroup className="bg-gray-300 rounded-full">
                 <InputGroupInput className="placeholder:text-neutral-600" id="inline-start-input" placeholder="Search..." />

@@ -9,17 +9,16 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from '@/components/ui/textarea'
 
-
 export default function Suggestions() {
   return (
     <>
-      <div className='container w-[80%] mx-auto p-6 '>
-        <h1 className='text-2xl text-blue-950 font-bold text-center mt-6 mb-6'>Suggestion Box</h1>
-        <div className='flex items-center  justify-center'>
+      <div className='container mx-auto w-full px-4 py-4 sm:w-[80%] sm:p-6'>
+        <h1 className='mt-4 mb-6 text-center text-2xl font-bold text-blue-950 sm:mt-6'>Suggestion Box</h1>
+        <div className='flex justify-center'>
           <Card className="w-full max-w-sm">
             <CardContent>
               <form>
-                <div className="flex flex-col gap-6">
+                <div className="flex flex-col gap-5 sm:gap-6">
                   <div className="grid gap-2">
                     <Label htmlFor="text">Name</Label>
                     <Input
@@ -42,13 +41,13 @@ export default function Suggestions() {
                     <div className="flex items-center">
                       <Label htmlFor="text">Suggestion</Label>
                     </div>
-                    <Textarea id="suggestion" placeholder="Type your message here."  required />
+                    <Textarea id="suggestion" placeholder="Type your message here." required />
                   </div>
                 </div>
               </form>
             </CardContent>
             <CardFooter className="flex-col gap-2">
-              <Button type="submit" className="w-full bg-navy font-semibold ">
+              <Button type="submit" className="w-full bg-navy font-semibold">
                 Submit Suggestion
               </Button>
             </CardFooter>

@@ -2,7 +2,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import React, { useState } from 'react'
-import logo from '../../../../public/logo-sporting.png'
+import logo from "../../../../public/logo-sporting.png"
 import {
     NativeSelect,
     NativeSelectOption,
@@ -24,6 +24,8 @@ export default function Navbar() {
 
         //call on translate API
     } */
+        
+     
 
     return (
         <>
@@ -45,13 +47,12 @@ export default function Navbar() {
                             setLang(e.target.value)
                             console.log(e.target.value)
                         }}>
-                            <NativeSelectOption value="">Translate to </NativeSelectOption>
-                            <NativeSelectOption value="Arabic">Arabic</NativeSelectOption>
-                            <NativeSelectOption value="English">English</NativeSelectOption>
-                            <NativeSelectOption value="French">French</NativeSelectOption>
-                            <NativeSelectOption value="Dutch">Dutch</NativeSelectOption>
+                            <NativeSelectOption className='font-semibold text-lg' value="">Translate to </NativeSelectOption>
+                            <NativeSelectOption className='font-semibold text-lg' value="Arabic">Arabic</NativeSelectOption>
+                            <NativeSelectOption className='font-semibold text-lg' value="English">English</NativeSelectOption>
                         </NativeSelect></li>
                         <li><Link href="/contactUs">Contact Us</Link></li>
+                        <li  className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-2.5 font-semibold text-white shadow-md transition hover:bg-amber-300 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><Link href="/articleCreate">Article Create/Edit</Link></li>
                     </ul>
                 </div>
                 <div className='lg:hidden relative flex justify-between mobile md:flex-col'>
@@ -65,7 +66,8 @@ export default function Navbar() {
                                 <NavigationMenuItem>
                                     <NavigationMenuTrigger><i className="fa-solid fa-bars "></i></NavigationMenuTrigger>
                                     <NavigationMenuContent>
-                                        <NavigationMenuLink href="/">Home</NavigationMenuLink>
+                                        <div className='p-1'>
+                                            <NavigationMenuLink href="/">Home</NavigationMenuLink>
                                         <NavigationMenuLink href="/about">About Us</NavigationMenuLink>
                                         <NavigationMenuLink href="/resources">Resources</NavigationMenuLink>
                                         <NavigationMenuLink href='/register'>Register</NavigationMenuLink>
@@ -79,9 +81,9 @@ export default function Navbar() {
                                         <NativeSelectOption value="">Translate to </NativeSelectOption>
                                         <NativeSelectOption value="Arabic">Arabic</NativeSelectOption>
                                         <NativeSelectOption value="English">English</NativeSelectOption>
-                                        <NativeSelectOption value="French">French</NativeSelectOption>
-                                        <NativeSelectOption value="Dutch">Dutch</NativeSelectOption>
                                     </NativeSelect>
+                                    <NavigationMenuLink href='/articleCreate'  className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-2.5 font-semibold text-white shadow-md transition hover:bg-amber-300 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Article Create/Edit</NavigationMenuLink>
+                                        </div>
                                 </NavigationMenuContent>
                             </NavigationMenuItem>
                         </NavigationMenuList>

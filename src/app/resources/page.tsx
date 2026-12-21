@@ -17,6 +17,7 @@ import {
 } from "@/components/ui/input-group"
 
 export default function Resources() {
+  const sortlist = [1,2]
   const topic = {
     name: "Knots",
     date: "24/12/2026",
@@ -32,7 +33,7 @@ export default function Resources() {
             <div className='mt-4'>
               <Field className="max-w-sm shadow-xl">
                 <InputGroup className='border-blue-950 rounded-full'>
-                  <InputGroupInput className='placeholder:text-blue-950' id="inline-start-input" placeholder="Search..." />
+                  <InputGroupInput className='placeholder:text-blue-950 active:bg-none' id="inline-start-input" placeholder="Search..." />
                   <InputGroupAddon align="inline-start">
                     <SearchIcon className="text-muted-foreground text-navy" />
                   </InputGroupAddon>
@@ -50,18 +51,13 @@ export default function Resources() {
                 <h4 className='text-2xl text-blue-950 font-bold text-center mt-6 mb-6'>Leadership Topics:</h4>
                 <FieldGroup className="max-w-sm">
                   <Field orientation="horizontal">
-                    <Checkbox id="terms-checkbox" name="terms-checkbox" />
-                    <Label htmlFor="terms-checkbox">SWOT Analysis</Label>
-                  </Field>
-                  <Field orientation="horizontal">
                     <Checkbox
                       id="terms-checkbox-2"
                       name="terms-checkbox-2"
-                      defaultChecked
                     />
                     <FieldContent>
                       <FieldLabel htmlFor="terms-checkbox-2">
-                        Accept terms and conditions
+                        {sortlist.i}
                       </FieldLabel>
                     </FieldContent>
                   </Field>
