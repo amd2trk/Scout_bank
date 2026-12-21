@@ -7,7 +7,7 @@ import { tag } from '@/app/types/tag';
 import { Button } from '@/components/ui/button';
 
 export default function Details() {
-  let tags: tag[] = [
+  const tags: tag[] = [
     {
       name: "knots",
       id: 1
