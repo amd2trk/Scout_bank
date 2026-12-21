@@ -57,7 +57,7 @@ export default function Resources() {
                     />
                     <FieldContent>
                       <FieldLabel htmlFor="terms-checkbox-2">
-                        {sortlist.i}
+                        {sortlist}
                       </FieldLabel>
                     </FieldContent>
                   </Field>

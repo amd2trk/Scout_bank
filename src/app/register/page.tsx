@@ -22,12 +22,12 @@ export default function Register() {
 
   let {handleSubmit} = form
 
-  async function handleRegister(values){
-    console.log(values);
+  async function handleRegister(/* values */){
+    console.log(/* values */);
     let response = await fetch("",{
       method:'POST',
       headers:{'Content-Type':'application/json'},
-      body:JSON.stringify(values)
+      /* body:JSON.stringify(values) */
     })
     let result = await response.json()     
     console.log(result);
