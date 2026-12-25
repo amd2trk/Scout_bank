@@ -11,13 +11,47 @@
 .text-navy{
   color: #036;
 }
+.text-guides{
+  color: #305333;
+}
+.bg-guides{
+  background-color: #305333;
+}
 
+:root {
+  --theme-text: #003366;
+}
+
+:root[data-theme="guides"] {
+  --theme-text: #166534;
+}
+
+body {
+  color: var(--theme-text);
+}
+
+:root[data-theme="navy"] .text-navy,
+:root[data-theme="navy"] .text-blue-950,
+:root[data-theme="navy"] .text-blue-900,
+:root[data-theme="navy"] .text-black {
+  color: #003366;
+}
+
+:root[data-theme="guides"] .text-navy,
+:root[data-theme="guides"] .text-blue-950,
+:root[data-theme="guides"] .text-blue-900,
+:root[data-theme="guides"] .text-black {
+  color: #166534;
+}
+
+body :is(h1, h2, h3, h4, h5, h6, p, label, li, a, span, button, strong, small, em, b, dt, dd):not(.text-white):not(nav *):not(footer *) {
+  color: var(--theme-text);
+}
 .loader {
   width: 32px;
   height: 32px;
   position: relative;
   border-radius: 50%;
-  color: #036;
   animation: fill 1s ease-in infinite alternate;
 }
 .loader::before , .loader::after {

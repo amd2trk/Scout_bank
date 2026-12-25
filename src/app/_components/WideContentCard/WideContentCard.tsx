@@ -24,7 +24,7 @@ const id =1
           <CardAction>
             <Badge variant="secondary" className='text-md'>{date}</Badge>
           </CardAction>
-          <CardTitle className=' text-navy font-bold text-2xl'>{title}</CardTitle>
+          <CardTitle className='   font-bold text-2xl'>{title}</CardTitle>
         </CardHeader>
         <CardFooter>
            <div className=' grid grid-cols-3'>

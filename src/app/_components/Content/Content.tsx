@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button'
 import { Field, FieldGroup, FieldLabel } from '@/components/ui/field'
 import { Input } from '@/components/ui/input'
 import { Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from '@/components/ui/popover'
+import { useTheme } from '@/Context/ThemeContext'
 import { useRef, useState } from 'react'
 
 
@@ -15,6 +16,8 @@ export default function ArticleContent({ text, setText }: { text: string, setTex
   const [rows, setRows] = useState(3)
   const [cols, setCols] = useState(3)
   const [open, setOpen] = useState(false)
+  const { active, toggle } = useTheme()
+
 
   function wrap(mark: (string)) {
     console.log(ref.current);
@@ -134,7 +137,7 @@ export default function ArticleContent({ text, setText }: { text: string, setTex
           }}></textarea>
         </div>
         <div className='lg:col-span-1 min-w-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 items-start gap-3'>
-          <div className='bg-blue-200 border border-gray-500 rounded-2xl p-2'>
+          <div className={`${active ? "bg-green-200" : "bg-blue-200"} border border-gray-500 rounded-2xl p-2`}>
             <h3>How to write?</h3>
             <div className='border border-gray-500 rounded-2xl p-3 ps-5'>
               <ul className='list-disc'>

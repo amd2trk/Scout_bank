@@ -1,4 +1,8 @@
 'use client'
+
+//COMMENTED OUT TILOL ITS BROUGHT TO WORKING CONDITIONS
+
+
 /* import { Field, FieldError, FieldGroup, FieldLabel } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
 import { Controller, useForm } from 'react-hook-form';
@@ -49,7 +53,7 @@ export default function Register() {
   return (
     <>
       <div className='container mx-auto my-6 flex w-full flex-1 flex-col px-4 sm:my-12 sm:w-[80%] sm:p-2'>
-      <h1 className='m-3 text-center text-3xl font-bold text-navy sm:m-4 sm:text-4xl'>Register</h1>
+      <h1 className='m-3 text-center text-3xl font-bold   sm:m-4 sm:text-4xl'>Register</h1>
         {/*<form onSubmit={handleSubmit(handleRegister)}>
           <div className='mx-auto grid w-full max-w-4xl grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-2'>
             <FieldGroup>
@@ -198,7 +202,7 @@ export default function Register() {
       </div>
 
       {/* <div className='container w-[80%] mx-auto mt-12 p-2 m-5 flex-1 flex flex-col'>
-        <h1 className='text-4xl text-navy font-bold text-center'>Register</h1>
+        <h1 className='text-4xl   font-bold text-center'>Register</h1>
         <form onSubmit={handleSubmit} className='text-center p-5 justify-evenly flex flex-col items-center  h-full'>
           <div className='grid gap-3 md:grid-cols-2'>
             <div>

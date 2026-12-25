@@ -19,7 +19,7 @@ export default function Home() {
     <>
       <div className=" container mx-auto min-h-full flex justify-around items-center p-3 flex-col">
         <div className="flex flex-col searchBar ">
-          <h1 className="text-navy font-bold text-3xl text-center p-2">Explore</h1>
+          <h1 className="  font-bold text-3xl text-center p-2">Explore</h1>
           <div>
             <Field className="max-w-ﻻ
              sm">

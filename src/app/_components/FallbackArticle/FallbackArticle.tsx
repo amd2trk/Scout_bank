@@ -1,3 +1,6 @@
+import { StaticImageData } from 'next/image';
+import userPic1 from '../../../../public/teepee_fire.png'
+import userPic2 from '../../../../public/teepeeFireLayout.png'
 export type Step = { label: string; text: string }
 export type Block = { heading: string; paragraphs?: string[]; steps?: Step[] }
 export type Article = {
@@ -7,7 +10,10 @@ export type Article = {
   ar: Block[]
   en: Block[]
   related: { label: string; href: string }[]
+  image1 : StaticImageData
+  image2: StaticImageData
 }
+
 
 export const FallbackArticle: Article = {
   title: 'Teepee Fire - نار الخيمة الهرمية',
@@ -75,4 +81,6 @@ export const FallbackArticle: Article = {
       ],
     },
   ],
+  image1 : userPic1,
+  image2 : userPic2
 }

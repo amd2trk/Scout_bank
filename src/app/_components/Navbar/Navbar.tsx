@@ -2,7 +2,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import React, { useState } from 'react'
-import logo from "../../../../public/logo-sporting.png"
+import logo1 from "../../../../public/seaScoutsFlag-preview.png"
+import logo2 from "../../../../public/GirlGuideFlag-preview.png"
 import {
     NativeSelect,
     NativeSelectOption,
@@ -15,9 +16,10 @@ import {
     NavigationMenuList,
     NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu"
+import { useTheme } from '@/Context/ThemeContext'
 
 export default function Navbar() {
-
+    const { active, toggle } = useTheme()
     const [lang, setLang] = useState("English")
 
 /*     function translatePage(lang: string) {
@@ -29,14 +31,14 @@ export default function Navbar() {
 
     return (
         <>
-            <nav className='bg-navy text-white sticky top-0 right-0 left-0 p-4 lg:text-lg md:text-sm z-50'>
+            <nav style={{backgroundColor : active ? "#305333" :"#003366"}} className=' text-white sticky top-0 right-0 left-0 p-4 lg:text-lg md:text-sm z-50'>
                 <div className='list-none hidden lg:flex justify-between desktop '>
                     <ul className='flex gap-4 items-center'>
-                        <li><Link href=""><Image src={logo} alt='scout bank logo' width={50} height={50}></Image></Link></li>
+                        <li><Link href=""><Image src={active ? logo2 : logo1} alt='scout bank logo' width={50} height={50} onClick={toggle}></Image></Link></li>
                         <li><Link href="/" className="font-bold" >The Scout Bank</Link></li>
                         <li><Link href="/">Home</Link></li>
-                        <li><Link href="/about">About Us</Link></li>
-                        <li><Link href="/resources">Resources</Link> </li>
+                        <li><Link href="/about">About us</Link></li>
+                        <li><Link href="/resources">Browse</Link> </li>
 
                     </ul>
                     <ul className='flex gap-4 items-center'>
@@ -57,7 +59,7 @@ export default function Navbar() {
                 </div>
                 <div className='lg:hidden relative flex justify-between mobile md:flex-col'>
                     <div className='flex items-center gap-4 '>
-                        <Link href=""><Image src={logo} alt='scout bank logo' width={50} height={50}></Image></Link>
+                        <Link href=""><Image src={active ? logo2 : logo1} alt='scout bank logo' width={50} height={50} onClick={toggle}></Image></Link>
                         <Link href="/" className="font-bold md:hidden">The Scout Bank</Link>
                     </div>
                     <div className='absolute right-3'>
@@ -68,8 +70,8 @@ export default function Navbar() {
                                     <NavigationMenuContent>
                                         <div className='p-1'>
                                             <NavigationMenuLink href="/">Home</NavigationMenuLink>
-                                        <NavigationMenuLink href="/about">About Us</NavigationMenuLink>
-                                        <NavigationMenuLink href="/resources">Resources</NavigationMenuLink>
+                                        <NavigationMenuLink href="/about">About us</NavigationMenuLink>
+                                        <NavigationMenuLink href="/resources">Browse</NavigationMenuLink>
                                         <NavigationMenuLink href='/register'>Register</NavigationMenuLink>
                                         <NavigationMenuLink href='/login'>Login</NavigationMenuLink>
                                         <NavigationMenuLink href='/dashboard'>Dasboard</NavigationMenuLink>

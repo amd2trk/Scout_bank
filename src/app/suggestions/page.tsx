@@ -1,3 +1,5 @@
+"use client"
+
 import React from 'react'
 import { Button } from "@/components/ui/button"
 import {
@@ -8,8 +10,11 @@ import {
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from '@/components/ui/textarea'
+import { useTheme } from '@/Context/ThemeContext'
 
 export default function Suggestions() {
+  const { active } = useTheme()
+
   return (
     <>
       <div className='container mx-auto w-full px-4 py-4 sm:w-[80%] sm:p-6'>
@@ -21,21 +26,11 @@ export default function Suggestions() {
                 <div className="flex flex-col gap-5 sm:gap-6">
                   <div className="grid gap-2">
                     <Label htmlFor="text">Name</Label>
-                    <Input
-                      id="name"
-                      type="name"
-                      placeholder="Example"
-                      required
-                    />
+                    <Input id="name" type="name" placeholder="Example" required />
                   </div>
                   <div className="grid gap-2">
                     <Label htmlFor="email">Email</Label>
-                    <Input
-                      id="email"
-                      type="email"
-                      placeholder="m@example.com"
-                      required
-                    />
+                    <Input id="email" type="email" placeholder="m@example.com" required />
                   </div>
                   <div className="grid gap-2">
                     <div className="flex items-center">
@@ -47,7 +42,7 @@ export default function Suggestions() {
               </form>
             </CardContent>
             <CardFooter className="flex-col gap-2">
-              <Button type="submit" className="w-full bg-navy font-semibold">
+              <Button type="submit" className={`w-full ${active ? "bg-green-700" : "bg-navy"} font-semibold"`}>
                 Submit Suggestion
               </Button>
             </CardFooter>
